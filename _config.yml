@@ -1,0 +1,5 @@
+# GitHub Pages builds this site with Jekyll. Static files are copied through,
+# including llms.txt. Underscore paths such as blog/_post-template.html stay
+# unpublished.
+include:
+  - llms.txt
